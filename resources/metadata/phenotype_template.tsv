@@ -1,0 +1,4 @@
+FID	IID	run_accession	biosample	bioproject	phenotype_label	phenotype_gemma	phenotype_plink	sex	keep	note
+SRRXXXXXXX	SRRXXXXXXX	SRRXXXXXXX	SAMNXXXXXXX	PRJNA734084	horned	0	1	F	1	keep FID and IID equal to the run accession in the first pass so IDs stay consistent through BAM VCF and PLINK files
+SRRYYYYYYY	SRRYYYYYYY	SRRYYYYYYY	SAMNYYYYYYY	PRJNA734084	polled	1	2	F	1	keep PIS animals out of the first binary horned-vs-polled run
+SRRZZZZZZZ	SRRZZZZZZZ	SRRZZZZZZZ	SAMNZZZZZZZ	PRJNA734084	PIS	-9	-9	F	0	"include later only for structural-variant follow-up, not the first GWAS"
