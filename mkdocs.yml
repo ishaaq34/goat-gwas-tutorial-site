@@ -1,6 +1,6 @@
 site_name: Goat GWAS Tutorial
 site_description: Realistic goat FASTQ-to-GWAS tutorial
-site_author: ishaaq34
+site_author: Raja Ishaq Nabi Khan
 theme:
   name: readthedocs
   highlightjs: true
@@ -16,4 +16,4 @@ markdown_extensions:
 nav:
   - Home: index.md
   - Tutorial: goat_fastq_to_gwas.md
-  - About: about.md
+  - About the Author: about.md
