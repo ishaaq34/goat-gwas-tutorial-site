@@ -1,0 +1,19 @@
+site_name: Goat GWAS Tutorial
+site_description: Realistic goat FASTQ-to-GWAS tutorial
+site_author: ishaaq34
+theme:
+  name: readthedocs
+  highlightjs: true
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Tutorial: goat_fastq_to_gwas.md
+  - About: about.md
